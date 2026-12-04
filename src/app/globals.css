@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "@fontsource-variable/onest";
+@import "@fontsource/jetbrains-mono/400.css";
+
+/* Палитра ОТК: единственный цвет — бордовый #951817, остальное ЧБ. См. CLAUDE.md */
+@theme {
+  --color-accent: #951817;
+  --color-accent-hover: #7d1413;
+  --color-accent-soft: #f6e8e8;
+  --color-page: #f4f4f4;
+  --color-sidebar: #f8f8f8;
+  --color-surface: #ffffff;
+  --color-line: #e5e5e5;
+  --color-ink: #1a1a1a;
+  --color-ink-2: #6e6e6e;
+  --color-ink-3: #a3a3a3;
+  --font-sans: "Onest Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius-card: 8px;
+}
+
+html,
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+}
+
+@utility card {
+  @apply rounded-[8px] border border-line bg-surface;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.03);
+}
+@utility btn {
+  @apply inline-flex h-9 items-center justify-center gap-2 rounded-[8px] px-4 text-[13px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-accent text-white hover:bg-accent-hover;
+}
+@utility btn-secondary {
+  @apply btn border border-line bg-surface text-ink hover:bg-page;
+}
+@utility btn-text {
+  @apply btn px-2 text-ink-2 hover:text-ink;
+}
+@utility input {
+  @apply w-full rounded-[8px] border border-line bg-surface px-3 py-2 text-[14px] outline-none focus:border-accent;
+}
+@utility label {
+  @apply mb-1.5 block text-[13px] font-medium text-ink;
+}
+@utility num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

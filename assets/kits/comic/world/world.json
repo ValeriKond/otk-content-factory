@@ -1,0 +1,106 @@
+{
+ "barrier_arm": [
+  126,
+  10
+ ],
+ "bg_board": [
+  256,
+  224
+ ],
+ "bg_gate": [
+  256,
+  224
+ ],
+ "bg_night": [
+  256,
+  224
+ ],
+ "bg_office": [
+  256,
+  200
+ ],
+ "bg_room": [
+  256,
+  224
+ ],
+ "bg_street": [
+  256,
+  224
+ ],
+ "boss_calm": [
+  76,
+  90
+ ],
+ "boss_shock": [
+  76,
+  90
+ ],
+ "cab_window": [
+  200,
+  160
+ ],
+ "driver_angry": [
+  80,
+  92
+ ],
+ "driver_blink": [
+  80,
+  92
+ ],
+ "driver_smirk": [
+  80,
+  92
+ ],
+ "lena_blink": [
+  72,
+  88
+ ],
+ "lena_shock": [
+  72,
+  88
+ ],
+ "lena_smile": [
+  72,
+  88
+ ],
+ "map_land": [
+  200,
+  110
+ ],
+ "office_desk": [
+  256,
+  64
+ ],
+ "stranger_hide": [
+  84,
+  104
+ ],
+ "stranger_talk": [
+  84,
+  104
+ ],
+ "truck_back": [
+  96,
+  96
+ ],
+ "truck_front": [
+  104,
+  100
+ ],
+ "truck_side": [
+  156,
+  70
+ ],
+ "truck_side_blue": [
+  156,
+  70
+ ],
+ "villain_shock": [
+  84,
+  96
+ ],
+ "villain_smirk": [
+  84,
+  96
+ ]
+}

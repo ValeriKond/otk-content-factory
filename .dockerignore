@@ -1,0 +1,10 @@
+node_modules
+.next
+data
+dist
+public/sandbox
+.env
+.env.*
+!.env.example
+.git
+*.log
